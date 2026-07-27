@@ -4,7 +4,7 @@ A modern, responsive workout guide website designed to help users follow a simpl
 
 🌐 Live Demo: [https://guidegym.netlify.app/](https://guidegym.netlify.app/)
 
-## Overview
+## 📜 Overview
 
 Gym Guide is a static web project built to make fitness planning more approachable. It provides a structured weekly workout schedule with focused routines for:
 
@@ -16,7 +16,7 @@ Gym Guide is a static web project built to make fitness planning more approachab
 - Hamstrings + Abs
 - Full weekly progression
 
-## Features
+## ✨ Features
 
 - Responsive and mobile-friendly layout
 - Clean modern UI with card-based navigation
@@ -25,20 +25,20 @@ Gym Guide is a static web project built to make fitness planning more approachab
 - Easy to browse and share
 - Fast-loading static website
 
-## Tech Stack
+## 🛠  Tech Stack
 
 - HTML5
 - Tailwind CSS
 - DaisyUI
 - Netlify for deployment
 
-## Project Structure
+## 📁 Project Structure
 
 - index.html — main landing page and weekly workout overview
 - monday.html, tuesday.html, etc. — workout pages for each day
 - images/ — visual assets used across the site
 
-## Getting Started
+## 📦 Getting Started
 
 1. Clone the repository:
    ```bash
@@ -47,16 +47,22 @@ Gym Guide is a static web project built to make fitness planning more approachab
 2. Open the project folder.
 3. Launch the website by opening index.html in your browser, or use a live server extension such as VS Code Live Server.
 
-## Usage
+## ⭐ Usage
 
 - Open the homepage to view the full 7-day plan.
 - Click on any day card to explore that day's workout routine.
 - Use the plan as a simple guide for your weekly training schedule.
 
-## Contributing
+## ⚡ Contributing
 
 Contributions are welcome. If you have ideas for improving the design, workout content, or user experience, feel free to open an issue or submit a pull request.
 
-## Author
+## 🧑‍💻 Author
 
-Built as a simple fitness-focused web project for showcasing a structured weekly workout guide.
+**Ritam Mondal (MrBengaliHacker)**
+
+🔗 GitHub Profile — https://github.com/MrBengaliHacker
+
+---
+
+⭐ If you found this project useful, consider giving it a star!
